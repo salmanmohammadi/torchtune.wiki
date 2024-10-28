@@ -1,4 +1,4 @@
-## Oficial examples
+## Official examples
 
 ### RSO 
 An implementation of RSO which extends torchtune's DPO trainers.\
