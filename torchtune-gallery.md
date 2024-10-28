@@ -1,5 +1,5 @@
 ## Oficial examples
-| ####RSO |
+| #### RSO |
 |--------------|
 | An implementation of RSO which extends torchtune's DPO trainers. <br> GitHub: https://github.com/SalmanMohammadi/torchtune <br> Hugging Face: https://huggingface.co/smohammadi/tinyllama_rm_sentiment_1b |
 
